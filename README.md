@@ -1,9 +1,10 @@
 # 💫 Hakkımda
-Web uygulamaları ve tarayıcıda çalışan 3D oyunlar geliştiren bir yazılımcıyım. Kullanıcıya hızlı, sade ve çalışır ürünler sunmaya odaklanıyorum.<br><br>
+React ile modern web uygulamaları geliştiren, son dönemde AI Engineering'e odaklanan bir yazılımcıyım. Yapay zekâyı gerçek ürünlere entegre eden, kullanışlı ve ölçeklenebilir uygulamalar geliştirmeyi hedefliyorum.<br><br>
+🤖 AI Engineering üzerine eğitimler aldım ve bu alanda ilerliyorum<br>
+⚛️ React ile ileri seviye web uygulamaları geliştiriyorum<br>
+🐍 Python & Flask ile full-stack projeler yapıyorum<br>
+🎮 JavaScript & Three.js ile tarayıcıda çalışan 3D oyunlar geliştiriyorum<br>
 🎓 Bilgisayar Programcılığı @ Gümüşhane Üniversitesi<br>
-🎮 JavaScript & Three.js ile tarayıcı oyunları geliştiriyorum<br>
-🐍 Python & Flask ile full-stack web uygulamaları yapıyorum<br>
-⚛️ Şu anda React öğreniyorum<br>
 🌍 Staj ve remote çalışma fırsatlarına açığım
 
 ## 🌐 Bağlantılar
@@ -29,7 +30,7 @@ Web uygulamaları ve tarayıcıda çalışan 3D oyunlar geliştiren bir yazılı
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 
 **Frameworks & Libraries**<br>
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
 
 **Databases**<br>
 ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
@@ -37,15 +38,9 @@ Web uygulamaları ve tarayıcıda çalışan 3D oyunlar geliştiren bir yazılı
 **Tools & Deploy**<br>
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitHub Pages](https://img.shields.io/badge/github%20pages-%23327FC7.svg?style=for-the-badge&logo=github&logoColor=white) ![Render](https://img.shields.io/badge/Render-%2346E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
 
-**Öğreniyorum**<br>
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+**AI Engineering**<br>
+![AI Engineering](https://img.shields.io/badge/AI%20Engineering-%236E44FF.svg?style=for-the-badge&logo=openai&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 
 ---
 
-# 📊 GitHub İstatistikleri
-![](https://github-readme-stats.vercel.app/api?username=fevvat&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=fevvat&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=fevvat&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
----
 [![](https://visitcount.itsvg.in/api?id=fevvat&icon=0&color=0)](https://visitcount.itsvg.in)
